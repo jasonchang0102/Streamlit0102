@@ -1299,7 +1299,7 @@ def render_connect():
 
     st.markdown("I'm looking for organizations where the right analytical framework, data platform, and team mentorship can turn fragmented data into confident decisions. I have built trusted platforms and developed analytics capabilities at four organizations — a $1.68B enterprise, a DTC startup, a B2B telecom company, and a consumer electronics manufacturer. The methodology scales regardless of industry.")
 
-st.write("")
+    st.write("")
     c1, c2, c3 = st.columns(3)
     with c1:
         st.markdown("💼 **LINKEDIN**")
