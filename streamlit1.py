@@ -1309,7 +1309,7 @@ def render_connect():
         st.markdown("jason.chang01022024@gmail.com")
     with c3:
         st.markdown("📱 **PHONE**")
-        st.markdown("(626) 203-3319")
+        st.markdown("")
     with c4:
         st.markdown("📍 **LOCATION**")
         st.markdown("Hacienda Heights, CA")
