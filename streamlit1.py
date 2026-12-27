@@ -11,7 +11,7 @@ from pathlib import Path
 # =============================================================================
 # CONFIG
 # =============================================================================
-RESUME_URL = "https://github.com/jasonchang0102/Streamlit0102/raw/main/--Jason_Chang_Sr_BI_Analytics_Manager_Resume--03-19-26.pdf"
+RESUME_URL = "https://github.com/jasonchang0102/Streamlit0102/raw/main/Jason_Chang_BI_Analytics_Manager%28github%29.pdf"
 BASE_DIR = Path(__file__).parent
 ASSETS = BASE_DIR / "assets"
 DATA = BASE_DIR / "data"
@@ -1299,8 +1299,8 @@ def render_connect():
 
     st.markdown("I'm looking for organizations where the right analytical framework, data platform, and team mentorship can turn fragmented data into confident decisions. I have built trusted platforms and developed analytics capabilities at four organizations — a $1.68B enterprise, a DTC startup, a B2B telecom company, and a consumer electronics manufacturer. The methodology scales regardless of industry.")
 
-    st.write("")
-    c1, c2, c3, c4 = st.columns(4)
+st.write("")
+    c1, c2, c3 = st.columns(3)
     with c1:
         st.markdown("💼 **LINKEDIN**")
         st.markdown('<a href="https://linkedin.com/in/jchang0102" target="_blank">linkedin.com/in/jchang0102</a>', unsafe_allow_html=True)
@@ -1308,9 +1308,6 @@ def render_connect():
         st.markdown("📧 **EMAIL**")
         st.markdown("jason.chang01022024@gmail.com")
     with c3:
-        st.markdown("📱 **PHONE**")
-        st.markdown("")
-    with c4:
         st.markdown("📍 **LOCATION**")
         st.markdown("Hacienda Heights, CA")
 
